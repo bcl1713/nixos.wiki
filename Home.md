@@ -29,13 +29,13 @@ This documentation is organized into sections from beginner-friendly to advanced
 
 ## Quick Links
 
-- [Installation Guide](Getting-Started-Installation-Guide.md)
-- [Core Features](Core-Features)
-- [Configuration Options](/Customization-Module-Options.md)
-- [Troubleshooting Common Issues](Common-Issues)
+- [Installation Guide](Getting-Started-Installation-Guide)
+- [Module Configuration Options](Customization-Module-Options)
+- [Advanced Secret Management](Advanced-Secret-Management)
+- [System Monitoring](Utilities-System-Monitoring)
 
 ## Project Links
 
-- [Main Repository](https://github.com/bcl1713/nixos-config)
-- [Issue Tracker](https://github.com/bcl1713/nixos-config/issues)
-- [Changelog](https://github.com/bcl1713/nixos-config/blob/main/CHANGELOG.md)
+- [Main Repository](https://github.com/bcl1713/nixos)
+- [Issue Tracker](https://github.com/bcl1713/nixos/issues)
+- [Changelog](https://github.com/bcl1713/nixos/blob/main/CHANGELOG.md)
