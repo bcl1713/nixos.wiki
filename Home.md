@@ -29,9 +29,9 @@ This documentation is organized into sections from beginner-friendly to advanced
 
 ## Quick Links
 
-- [Installation Guide](Installation-Guide)
+- [Installation Guide](Getting-Started-Installation-Guide.md)
 - [Core Features](Core-Features)
-- [Configuration Options](Configuration-Options-Reference)
+- [Configuration Options](/Customization-Module-Options.md)
 - [Troubleshooting Common Issues](Common-Issues)
 
 ## Project Links
